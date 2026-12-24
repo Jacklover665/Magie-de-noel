@@ -1,0 +1,9 @@
+html,body,#root,main{margin:0;height:100%;overflow:hidden;background:#071236}
+canvas{touch-action:none}
+.overlay{position:fixed;inset:0;display:flex;flex-direction:column;justify-content:space-between;align-items:center;text-align:center;pointer-events:none;color:#fffaf0;font:600 clamp(1rem,2.2vw,1.35rem)/1.4 'Cormorant Garamond',serif;padding:env(safe-area-inset-top) 16px env(safe-area-inset-bottom)}
+h1{margin:2vh 0;font:400 clamp(3.2rem,10vw,6.5rem)/1.2 'Great Vibes',cursive;color:#ffd76a;text-shadow:0 0 12px #ffb52e,0 4px 20px #000}
+.bottom{max-width:42rem;padding-bottom:12px;text-shadow:0 1px 8px #000,0 0 4px #000}
+p{margin:6px 0}
+nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:10px;pointer-events:auto}
+button{font:inherit;font-size:.95rem;color:#fffaf0;background:#8f101ccc;border:1px solid #ffd76a;border-radius:24px;padding:7px 16px;cursor:pointer}
+button:focus-visible{outline:3px solid #fff}
